@@ -324,6 +324,29 @@ img {
     }
 
     .cursos_titulo {
+        font-size: 50px;
+    }
 
+    .cursos_txt {
+        font-size: 20px;
+    }
+}
+
+@media(min-width:1280px){
+    .conteudo {
+        width: 1200px;
+        margin: 0 auto;
+    }
+
+    .logo {
+        font-size: 60px;
+    }
+
+    .banner .conteudo {
+        top: 40%;
+    }
+
+    .info {
+        margin-top: -220px;
     }
 }
